@@ -8,6 +8,6 @@ Here you’ll find documentation, lore, and technical notes that bind everything
 - [Societies & Elements] 
 - [Technical Docs] 
 - [Lore & Narrative]
-- [Changelog]
+- [Changelog](https://github.com/skrms/Soul-of-Society/wiki/Changelog)
 
 This data pack is attempting to give more meaning to your adventuring. XP now can be used to fuel relics(new items that give cool effects), start rituals(large scale sacrifice for game rule changes), and interact with the brand new Book of Becoming(your life support in the new soul expansion)
