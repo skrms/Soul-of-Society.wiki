@@ -1,15 +1,15 @@
 # Soul Wiki
 
-- [Home](./Home.md)
+- [Home](https://github.com/skrms/Soul-of-Society/wiki/Home.md)
 
 ## Systems
-- [Directives](./Directives.md)
-- [Book of Becoming](./Book-of-Becoming.md)
+- [Directives](https://github.com/skrms/Soul-of-Society/wiki/Directives.md)
+- [Book of Becoming](https://github.com/skrms/Soul-of-Society/wiki//Book-of-Becoming.md)
 
 ## World
-- [Societies & Elements](./Societies-and-Elements.md)
-- [Lore & Narrative](./Lore-and-Narrative.md)
+- [Societies & Elements](https://github.com/skrms/Soul-of-Society/wiki/Societies-and-Elements.md)
+- [Lore & Narrative](https://github.com/skrms/Soul-of-Society/wiki/Lore-and-Narrative.md)
 
 ## Development
-- [Technical Docs](./Technical-Docs.md)
-- [Changelog](./Changelog.md)
+- [Technical Docs](https://github.com/skrms/Soul-of-Society/wiki/Technical-Docs.md)
+- [Changelog](https://github.com/skrms/Soul-of-Society/wiki/Changelog.md)
