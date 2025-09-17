@@ -4,7 +4,7 @@ Here you’ll find documentation, lore, and technical notes that bind everything
 
 ## Quick Links
 - [Directives]
-- [Book of Becoming] 
+- [Book of Becoming](https://github.com/skrms/Soul-of-Society/wiki/Book-of-Becoming)
 - [Societies & Elements] 
 - [Technical Docs] 
 - [Lore & Narrative]
